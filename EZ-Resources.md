@@ -26,7 +26,7 @@ Fuel s a type of crafting resource for various objects, with no special use curr
 Gas is a type of crafting resource for various objects, and is also consumed by the Workbench for crafting.
 
 ## Medical Supplies
-Medical supplies are used by Medbays to heal players.
+Medical supplies are used by Medbays to heal players, and used to craft Medikits.
 
 ## Parts
 Parts are the most commonly used resource. It can be used to repair broken devices, craft various things, and upgrade devices.

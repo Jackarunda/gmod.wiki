@@ -11,7 +11,7 @@ Advanced Parts are a type of crafting resource for various objects. It is less c
 Ammo boxes are used by Sentries to fire at things. They can also replenish one magazine's worth of ammo at the cost of 30 rounds for any player weapon.
 
 ## Antimatter
-Antimatter is a rare and volatile type of resource. It will easily explode when dropped, and can only be manually ordered from the aid radio, taking about 10 minutes (by default) to arrive. Its only current use is crafting the Micro Blackhole Generator.
+Antimatter is a rare and volatile type of resource. It will easily explode when dropped, and cannot be easily ordered from the aid radio. Its only current use is crafting the Micro Blackhole Generator.
 
 ## Chemicals
 Chemicals are a type of crafting resource for various objects, with no special use currently.

@@ -8,8 +8,7 @@ Resources are consumed by entities to function, used to build and upgrade, and s
 Advanced Parts are a type of crafting resource for various objects. It is less common, coming in boxes of 20 instead of 100. It is also used to upgrade devices.
 
 ## Ammo
-Ammo boxes are used by Sentries, but can also replenish the player's weapons. 
-Press ALT+E while holding a weapon to receive one magazine's worth of ammo at the cost of 30 rounds.
+Ammo boxes are used by Sentries to fire at things. They can also replenish one magazine's worth of ammo at the cost of 30 rounds for any player weapon.
 
 ## Antimatter
 Antimatter is a rare and volatile type of resource. It will easily explode when dropped, and can only be manually ordered from the aid radio, taking about 10 minutes (by default) to arrive. Its only current use is crafting the Micro Blackhole Generator.

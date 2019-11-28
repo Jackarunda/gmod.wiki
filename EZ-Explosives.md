@@ -51,16 +51,18 @@ Powerful sticky plastic explosive with variable timed fuse. Defusal of the timed
 # Micro Black Hole Generator
 While not technically an explosive, the Black Hole Generator boasts an unconventional and highly destructive payload, which unfortunately is not instantaneously armed.
 
-## Usage and Behavior
-
-To use the Black hole Generator, simply double tap Use (E). After it is armed, it will slowly begin to, by its namesake, generate a micro black hole. This process will take up to 90 seconds, during which the generator is both unstable and vulnerable. Damaging it during this process will likely disable the device permanently.
-
-After the generator fully readies itself, it creates a micro black hole at the site of the generator, which slowly grows in size. Nearby objects and beings will experience an increasingly stronger pull force towards it, and is removed from existence if sucked in. At the tail end of its lifespan, the black hole will also emit lethal radiation.
-
 ## Obtaining the Black Hole Generator
 
 The generator is incredibly difficult to obtain when not in Sandbox mode. It can be crafted with the Build Kit, requiring of all things, 10 antimatter (one container). 
 
-Unlike most other objects, antimatter cannot be directly ordered by the Aid Radio. Upon request, it will take the outpost around 10 minutes to retrieve stock, and only then will it be available for airdrop. The container is highly volatile and can explode if thrown.
+Unlike most other objects, antimatter cannot be directly ordered by the Aid Radio. Upon request, it will take the outpost around 10 minutes to retrieve stock, and only then will it be available for airdrop. The container is also highly volatile and can explode if thrown, making field assembly risky.
 
 But perhaps the payoff is worth it...
+
+## Usage and Behavior
+
+To use the Black hole Generator, simply double tap Use (E). After it is armed, it will slowly begin to, by its namesake, generate a micro black hole. 
+
+This process will take up to 90 seconds, during which the generator is both unstable and vulnerable. Damaging it during this process will likely disable the device permanently.
+
+After the generator fully readies itself, it creates a micro black hole at the site of the generator, which slowly grows in size. Nearby objects and beings will experience an increasingly stronger pull force towards it, and is removed from existence if sucked in. At the tail end of its lifespan, the black hole will also emit lethal radiation, doing high damage to living beings within radius, before finally disappearing in a flash.

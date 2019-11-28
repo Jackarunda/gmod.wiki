@@ -27,10 +27,10 @@ Fragmentation grenade based off the M67, with a 5 second timed fuse. On detonati
 
 ### Mini-Nades
 A set of tiny, relatively weak grenades. They can be used on their own, but are primarily used as detonation fusing for large explosives.
-* Impact mini-nades are black and explode when hitting a surface. When used as fusing, they instead detect velocity change in the large explosive. It is also the strongest mini-nade.
+* Impact mini-nades are black and explode when hitting a surface. When used as fusing, they instead detect velocity change in the large explosive. It is the second strongest mini-nade.
 * Proximity mini-nades are red and explode when enemies are within 80 HU. When used as fusing, the detection range is increased to 120 HU. It is the weakest mini-nade.
 * Remote mini-nades are blue and detonates by remote trigger. It is the second weakest mini-nade.
-* Timed mini-nades are yellow and explode 3 seconds after arming. When used as fusing, it instead detonates after 10 seconds. It is the second strongest mini-nade.
+* Timed mini-nades are yellow and explode 3 seconds after arming. When used as fusing, it instead detonates after 10 seconds. It is the strongest mini-nade.
 
 To use a mini-nade as fusing, simply bump it into a large explosive when held. It will then be stuck to the explosive and can be armed.
 
@@ -46,3 +46,21 @@ Poisonous gas canister with 5 second timed fuse. When detonated, leaks its conte
 
 ### Time Bomb
 Powerful sticky plastic explosive with variable timed fuse. Defusal of the timed bomb is not instantaneous and requires multiple interactions, scaling with the initial time set. 
+
+
+# Micro Black Hole Generator
+While not technically an explosive, the Black Hole Generator boasts an unconventional and highly destructive payload, which unfortunately is not instantaneously armed.
+
+## Usage and Behavior
+
+To use the Black hole Generator, simply double tap Use (E). After it is armed, it will slowly begin to, by its namesake, generate a micro black hole. This process will take up to 90 seconds, during which the generator is both unstable and vulnerable. Damaging it during this process will likely disable the device permanently.
+
+After the generator fully readies itself, it creates a micro black hole at the site of the generator, which slowly grows in size. Nearby objects and beings will experience an increasingly stronger pull force towards it, and is removed from existence if sucked in. At the tail end of its lifespan, the black hole will also emit lethal radiation.
+
+## Obtaining the Black Hole Generator
+
+The generator is incredibly difficult to obtain when not in Sandbox mode. It can be crafted with the Build Kit, requiring of all things, 10 antimatter (one container). 
+
+Unlike most other objects, antimatter cannot be directly ordered by the Aid Radio. Upon request, it will take the outpost around 10 minutes to retrieve stock, and only then will it be available for airdrop. The container is highly volatile and can explode if thrown.
+
+But perhaps the payoff is worth it...

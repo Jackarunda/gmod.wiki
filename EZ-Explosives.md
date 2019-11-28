@@ -22,6 +22,10 @@ Proximity explosives that explode when stepped on. They can be colored for camou
 # Grenades
 Grenades are a special type of small explosives. They can be thrown very far when held even without a Gravity Gun, and also has a soft throw when thrown with Secondary Attack (RMB).
 
+Hold the Walk key and press Use (ALT+E) to arm the grenade, which also picks it up. Left click to perform a hard throw and right click to perform a soft throw, or press Use (E) again to drop it. 
+
+When the grenade is dropped or thrown, its spoon drops and it is fully armed. If one wishes to cook the grenade, quickly double-tappping Use (E) allows oneself to drop the spoon without throwing it.
+
 ### Frag Grenade
 Fragmentation grenade based off the M67, with a 5 second timed fuse. On detonation, it throws hundreds of lethal shrapnel with a large effective radius.
 

@@ -23,7 +23,7 @@ Proximity explosives that explode when stepped on. They can be colored for camou
 Grenades are a special type of small explosives. They can be thrown very far when held even without a Gravity Gun, and also has a soft throw when thrown with Secondary Attack (RMB).
 
 ### Frag Grenade
-Fragmentation grenade based off the M79, with a 5 second timed fuse. On detonation, it throws hundreds of lethal shrapnel with a large effective radius.
+Fragmentation grenade based off the M67, with a 5 second timed fuse. On detonation, it throws hundreds of lethal shrapnel with a large effective radius.
 
 ### Mini-Nades
 A set of tiny, relatively weak grenades. They can be used on their own, but are primarily used as detonation fusing for large explosives.

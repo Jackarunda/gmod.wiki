@@ -4,37 +4,37 @@ Resources are consumed by entities to function, used to build and upgrade, and s
 
 # Resource Types
 
-## Advanced Parts
+### Advanced Parts
 Advanced Parts are a type of crafting resource for various objects. It is less common, coming in boxes of 20 instead of 100. It is also used to upgrade devices.
 
-## Ammo
+### Ammo
 Ammo boxes are used by Sentries to fire at things. They can also replenish one magazine's worth of ammo at the cost of 30 rounds for any player weapon.
 
-## Antimatter
+### Antimatter
 Antimatter is a rare and volatile type of resource. It will easily explode when dropped, and cannot be easily ordered from the aid radio. Its only current use is crafting the Micro Blackhole Generator.
 
-## Chemicals
+### Chemicals
 Chemicals are a type of crafting resource for various objects, with no special use currently.
 
-## Explosives
+### Explosives
 Explosives are used as crafting resources for explosives like Landmines and Detpacks. The crate is volatile and will explode when destroyed.
 
-## Fuel
+### Fuel
 Fuel s a type of crafting resource for various objects, with no special use currently.
 
-## Gas
+### Gas
 Gas is a type of crafting resource for various objects, and is also consumed by the Workbench for crafting.
 
-## Medical Supplies
+### Medical Supplies
 Medical supplies are used by Medbays to heal players, and used to craft Medikits.
 
-## Parts
+### Parts
 Parts are the most commonly used resource. It can be used to repair broken devices, craft various things, and upgrade devices.
 
-## Power
+### Power
 Power is used as an energy source for various devices, including Medbays, Aid Radios and Sentries. It is also used in crafting.
 
-## Rations
+### Rations
 Rations are a form of edible resource, represented by Nutrient Boxes. Eating rations grants you very slow health regen, but eating regularly also increases your maximum health.
 
 

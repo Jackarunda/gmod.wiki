@@ -18,6 +18,8 @@ Sticky plastic explosives that are remotely triggered, and can unweld or break p
 ### Land Mines
 Proximity explosives that explode when stepped on. They can be colored for camouflage purposes when arming.
 
+Land mines have friendly detection and will not trigger near allies; however rough handling of it may cause accidental detonation.
+
 
 # Grenades
 Grenades are a special type of small explosives. They can be thrown very far when held even without a Gravity Gun, and also has a soft throw when thrown with Secondary Attack (RMB).

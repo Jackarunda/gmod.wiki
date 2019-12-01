@@ -2,7 +2,7 @@
 Most legacy explosives require you to acquire fusing kits. You can get them by spawning the **Fusing Equipment** entity in the **LEGACY Misc.** tab, then interacting with it to get fuses. After that, you will be able to arm bombs (using the 5 fuses you carry).
 
 ### Q: How to take off my armor / helmet / suit from Legacy Armor?
-Type in chat `*drop suit*`, `*drop armor*`, and `*drop helmet*` (with asterisks).
+Type in chat `*drop armor*`, `*drop helmet *`, and `*drop suit *` (with asterisks) respectively.
 
 ### Q: The Legacy Sentries can't shoot / can't power up!
 Legacy sentries (not the EZ Sentry) require Batteries and their respective linked ammo/rocket pods. Spawn them (they are in the same category), interact with the Sentry, then press "Ammunition" and "Electricity" to attach the boxes. 

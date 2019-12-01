@@ -1,10 +1,13 @@
 ### Q: How to arm the various bombs in Legacy Explosives?
-Most legacy explosives require you to acquire fusing kits. You can get them by spawning the Fusing Equipment entity in the Misc. tab, then interacting with it to get fuses.
+Most legacy explosives require you to acquire fusing kits. You can get them by spawning the **Fusing Equipment** entity in the **LEGACY Misc.** tab, then interacting with it to get fuses. After that, you will be able to arm bombs (using the 5 fuses you carry).
 
 ### Q: The Legacy Sentries can't shoot / can't power up!
-Legacy sentries (not the EZ Sentry) require Batteries and their respective linked ammo/rocket pods. Spawn them (they are in the same category), interact with the Sentry, then press "Ammunition" and "Battery" to attach the boxes. 
+Legacy sentries (not the EZ Sentry) require Batteries and their respective linked ammo/rocket pods. Spawn them (they are in the same category), interact with the Sentry, then press "Ammunition" and "Electricity" to attach the boxes. 
 
 If you don't know which ammo type a sentry uses, it is written on the texture of the sentry.
 
+### Q: JIDS entities aren't showing up / are broken!
+The old JIDS addon conflicts with JMod - uninstall it. JMod contains all JIDS entities in its LEGACY categories.
+
 ### Q: I still have questions/suggestions/ideas!
-Don't be shy, come to the Discord channel and share it with everyone!
+Don't be shy, come to [the Jackarunda Discord channel](https://discord.gg/YgYNcPj) and share it with everyone!

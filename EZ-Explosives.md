@@ -20,6 +20,12 @@ Proximity explosives that explode when stepped on. They can be colored for camou
 
 Land mines have friendly detection and will not trigger near allies; however rough handling of it may cause accidental detonation.
 
+### SLAM
+Tripwire activated shaped charge explosive. On detonation, sends a stream of lethal shrapnel in the direction of the laser, killing personnel and causing significant damage to vehicles. This can unweld prop vehicles and damage their passengers (even in seats).
+
+SLAMs have friendly detection, and will not detonate when tripped by the owner, their allies, as well as props/vehicles owned by them.
+
+SLAMs, like Mini-nades, can be used to trigger large explosives. This can be done by placing the SLAM on the large explosive and arming the SLAM.
 
 # Grenades
 Grenades are a special type of small explosives. They can be thrown very far when held even without a Gravity Gun, and also has a soft throw when thrown with Secondary Attack (RMB).
@@ -32,7 +38,7 @@ When the grenade is dropped or thrown, its spoon drops and it is fully armed. If
 Fragmentation grenade based off the M67, with a 5 second timed fuse. On detonation, it throws hundreds of lethal shrapnel with a large effective radius.
 
 ### Mini-Nades
-A set of tiny, relatively weak grenades. They can be used on their own, but are primarily used as detonation fusing for large explosives.
+A set of tiny, relatively weak grenades. They can be used on their own, but are primarily used to trigger large explosives.
 * Impact mini-nades are black and explode when hitting a surface. When used as fusing, they instead detect velocity change in the large explosive. It is the second strongest mini-nade.
 * Proximity mini-nades are red and explode when enemies are within 80 HU. When used as fusing, the detection range is increased to 120 HU. It is the weakest mini-nade.
 * Remote mini-nades are blue and detonates by remote trigger. It is the second weakest mini-nade.
@@ -42,13 +48,13 @@ To use a mini-nade as fusing, simply bump it into a large explosive when held. I
 
 
 # Large Explosives
-Large explosives are more powerful and have noticeably different behavior.
+Large explosives are more powerful and have noticeably different behavior among each other.
 
 ### Fougasse Mine
-Directional explosive with proximity fuse. When detonated, fires napalm from its top, which then sticks to the ground and burns for up to 30 seconds.
+Directional explosive with tripwire fuse. When detonated, it fires napalm from the top surface, which then sticks to the ground and burns for up to 30 seconds.
 
 ### Fumigator
-Poisonous gas canister with 5 second timed fuse. When detonated, leaks its contents slowly into the surrounding area. Gas will fill rooms and damage living beings that breathe it in.
+Poisonous gas canister with 5 second timed fuse. When detonated, it leaks its contents slowly into the surrounding area. Gas will fill rooms and damage living beings that breathe it in.
 
 ### Time Bomb
 Powerful sticky plastic explosive with variable timed fuse. Defusal of the timed bomb is not instantaneous and requires multiple interactions, scaling with the initial time set. 

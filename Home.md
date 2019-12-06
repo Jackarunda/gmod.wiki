@@ -1,3 +1,3 @@
 Welcome to the JMod wiki!
 
-Everything is still under construction so please don't touch anything.
+You can select a relevant tab to the right for more information.

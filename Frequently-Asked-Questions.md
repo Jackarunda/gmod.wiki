@@ -16,5 +16,8 @@ The old JIDS addon conflicts with JMod - uninstall it. JMod contains all JIDS en
 You can spawn the **Turret/Radio Repair Kit** entity in the **LEGACY Misc.** tab, then use the sentry/radio when the repair kit is nearby (*don't use the repair kits*).
 For EZ Sentries, EZ Aid Radios or any EZ device, they can be fixed with a box of parts. Bump the box into the entities to fix them.
 
+### Q: I can't arm bombs / use ALT+E!
+Check if your Walk is bound to ALT. If it's unbound, type in console `bind alt +walk` or use the options menu.
+
 ### Q: I still have questions/suggestions/ideas!
 Don't be shy, come to [the Jackarunda Discord channel](https://discord.gg/YgYNcPj) and share it with everyone!

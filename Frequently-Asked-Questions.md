@@ -12,5 +12,9 @@ If you don't know which ammo type a sentry uses, it is written on the texture of
 ### Q: JIDS entities aren't showing up / are broken!
 The old JIDS addon conflicts with JMod - uninstall it. JMod contains all JIDS entities in its LEGACY categories.
 
+### Q: I can't fix the sentries and radios!
+You can spawn the **Turret/Radio Repair Kit** entity in the **LEGACY Misc.** tab, then use the sentry/radio when the repair kit is nearby (*don't use the repair kits*).
+For EZ Sentries, EZ Aid Radios or any EZ device, they can be fixed with a box of parts. Bump the box into the entities to fix them.
+
 ### Q: I still have questions/suggestions/ideas!
 Don't be shy, come to [the Jackarunda Discord channel](https://discord.gg/YgYNcPj) and share it with everyone!

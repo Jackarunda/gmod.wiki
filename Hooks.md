@@ -16,9 +16,9 @@ This hook is called when a player requests a package with the Aid Radio. Use it 
 ### Example:
 ```lua
 hook.Add("JMod_CanRadioRequest", "MyRadioHook", function(ply, radio, pkg)
-    if pkg == "antimaterial" and not ply:IsAdmin() then
+    if pkg == "antimatter" and not ply:IsAdmin() then
         return false, "negative, only admins can call this."
     end
 end)
 ```
-This code snippet restricts antimaterial to admins only.
+This code snippet restricts antimatter to admins only.

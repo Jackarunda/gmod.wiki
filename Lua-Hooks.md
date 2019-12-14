@@ -38,6 +38,52 @@ end)
 This code snippet restricts antimatter to admins only.
 
 ***
+## `JMod_RadioDelivery(ply, transceiver, pkg, time, pos)`
+### Description
+
+This hook is called after a package has been confirmed. You can modify how long it takes or where it is dropped here.
+
+### Arguments:
+1. **Entity** `ply`
+
+The player who requested aid.
+
+2. **Entity** `transceiver`
+
+The radio that was used.
+
+3. **String** `pkg`
+
+Name of the package. Get package info with `JMOD_CONFIG.RadioSpecs.AvailablePackages[pkg]`.
+
+4. **Number** `time`
+
+The amount of time this request was going to take.
+
+5. **Vector** `pos`
+
+The position this request was going to drop at.
+
+### Returns:
+1. **Number** `newTime` 
+
+The new time to override with.
+
+2. **Vector** `newPos` 
+
+The new position to override with.
+
+### Example:
+```lua
+hook.Add("JMod_RadioDelivery", "MyDeliveryHook", function(ply, radio, pkg, time, pos)
+    if ply:IsAdmin() then
+        return math.ceil(time * 0.5), nil
+    end
+end)
+```
+This code snippet makes deliveries twice as fast for admins.
+
+***
 ## `JMod_CanWorkbenchBuild(ply, workbench, itemName)`
 ### Description
 

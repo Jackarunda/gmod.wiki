@@ -1,0 +1,112 @@
+# Server
+
+## `JMod_CanRadioRequest(ply, transceiver, pkg)`
+### Description
+
+This hook is called when a player requests a package with the Aid Radio. Use it to add restrictions to packages under certain conditions.
+
+### Arguments:
+1. **Entity** `ply`
+
+The player who requested aid.
+
+2. **Entity** `transceiver`
+
+The radio that was used.
+
+3. **String** `pkg`
+
+Name of the package. Get package info with `JMOD_CONFIG.RadioSpecs.AvailablePackages[pkg]`.
+
+### Returns:
+1. **Boolean** `override` 
+
+If `false`, the radio request is denied.
+
+2. **String** `msg` 
+
+Message given the the player if the request is denied. (Make it tacticool!)
+
+### Example:
+```lua
+hook.Add("JMod_CanRadioRequest", "MyRadioHook", function(ply, radio, pkg)
+    if pkg == "antimatter" and not ply:IsAdmin() then
+        return false, "negative, only admins can call this."
+    end
+end)
+```
+This code snippet restricts antimatter to admins only.
+
+***
+## `JMod_CanWorkbenchBuild(ply, workbench, itemName)`
+### Description
+
+This hook is called when a player tries to craft an entity in the workbench.
+
+### Arguments:
+1. **Entity** `ply` 
+
+The player who tried to craft.
+
+2. **Entity** `workbench` 
+
+The workbench that was used.
+
+3. **String** `itemName` 
+
+Name of the item. Get recipe info with `JMOD_CONFIG.Recipes[itemName]`.
+
+### Returns:
+1. **Boolean** `override` 
+
+If `false`, the object will not be built.
+
+2. **String** `msg` 
+
+Message given the the player if the object is not built.
+
+***
+## `JMod_CanKitBuild(ply, kit, itemName)`
+### Description
+
+This hook is called when a player tries to craft an entity in the workbench.
+
+### Arguments:
+1. **Entity** `ply`
+
+The player who tried to craft.
+
+2. **Entity** `kit`
+
+The Build Kit used by the player.
+
+3. **Table** `info`
+
+A table containing info about the craftable object. It is in the format of `{id, printName, cost, offset}`, where cost is a key-value table containing the resource type and amount, and offset is the multiplier of height the object is spawned at.
+
+Note that in addition to the objects in JMOD_CONFIG.Blueprints, this also contains two actions, `ez nail` and `package`.
+
+### Returns:
+1. **Boolean** `override`
+
+If `false`, the object will not be crafted.
+
+2. **String** `msg`
+
+Message given the the player if the object is not crafted.
+
+### Example:
+```lua
+hook.Add("JMod_CanKitBuild", "MyKitHook", function(ply, kit, info)
+    print(ply:GetName() .. " tried to make " .. info[1] .. "! Its cost is:")
+    PrintTable(info[3])
+end)
+```
+If you tried to make a sentry, this would print:
+```
+8Z tried to make EZ Sentry! Its cost is:
+parts = 200
+power = 100
+ammo = 300
+advparts = 20
+```

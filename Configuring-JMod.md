@@ -12,6 +12,8 @@ Note that config files can get obsolete as new updates push new features. If it 
 
 # Lua Configuration
 
+## Build Functions
+
 Some blueprints, like the HL2 Jeep, needs a special function to be spawned. You can add these functions without editing JMod as well.
 
 You need to have an autorun Lua file. Either place one in `garrysmod/lua/autorun`, or `garrysmod/addons/YOUR_ADDON_NAME/lua_autorun`. The contents should look as follows:
@@ -19,17 +21,15 @@ You need to have an autorun Lua file. Either place one in `garrysmod/lua/autorun
 -- Autorun file
 AddCSLuaFile()
 
-JMOD_LUA_CONFIG = {
-    BuildFuncs = {
-        spawnMyThing = function(playa, position, angles)
-            local Ent = ents.Create("my_special_thing")
-            Ent:SetModel("models/mymodel.mdl")
-            Ent:SetPos(position)
-            Ent:SetAngles(angles)
-            Ent.Owner=playa
-            Ent:Spawn()
-        end
-    }
+JMOD_LUA_CONFIG.BuildFuncs = {
+    spawnMyThing = function(playa, position, angles)
+        local Ent = ents.Create("my_special_thing")
+        Ent:SetModel("models/mymodel.mdl")
+        Ent:SetPos(position)
+        Ent:SetAngles(angles)
+        Ent.Owner=playa
+        Ent:Spawn()
+    end
 }
 ```
 
@@ -46,3 +46,28 @@ After that, you can use the name of the function as part of the config file, as 
 	]
 }
 ```
+
+## Armor Offsets (upcoming)
+
+JMod's armor may not fit properly on every model. Armor offsets allow you to define custom position, angles and scale for armor on specific playermodels so that they look good.
+
+The table follows the format of `JMod_ArmorTable` with the outermost table being the playermodel. That is to say,
+```lua
+JMOD_LUA_CONFIG.ArmorOffsets["player_model_file.mdl"] = {
+    Face={
+        ["GasMask"]={
+            siz=Vector(1,1,1),
+            pos=Vector(0,1.7,0),
+            ang=Angle(100,180,90),
+        },
+	["BallisticMask"]={
+            siz=Vector(1,1,1),
+            pos=Vector(5,-68,0),
+            ang=Angle(92,180,90),
+	}
+    },
+    -- etc.
+}
+```
+
+As with build functions, the best practice is to have your own autorun file. You can find all existing armor values in `jmod_shared.lua`, and edit the values from there.

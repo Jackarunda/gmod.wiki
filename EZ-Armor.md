@@ -10,6 +10,8 @@ Face equipment, including the ballistic mask and gas mask, can be toggled on and
 
 Equipped armor provide protection in its respective region until it is fully destroyed, at which point it will disappear. The amount of protection provided is subject to a maximum cap (90% for most damage types).
 
+Every armor piece has a weight value, which totals up and determines how slow the player walks. The equation for this is `speed_fraction = math.Clamp(1 - (0.8 * (total_weight / 225) * ArmorWeightMult), 0.05, 1)` where `ArmorWeightMult` is the config setting.
+
 # Armor Types
 
 ## Face

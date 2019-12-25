@@ -67,7 +67,9 @@ Explosive grenade based off the British No. 69. It will explode on contact after
 Canister grenade with 5 second timed fuse. On detonation, spreads napalm in a short area around itself, creating flames.
 
 ### Stick Grenade
-Explosive/fragmentation grenade based off the German Stielhandgranate, with 5 second timed fuse. The stick design allows it to be thrown much further than regular grenades. A fragmentation sleeve can be toggled with SHIFT+ALT+E, which will create shrapnel instead of causing explosive damage.
+Explosive/fragmentation grenade based off the German Stielhandgranate, with 5 second timed fuse. The stick design allows it to be thrown much further than regular grenades. 
+
+A fragmentation sleeve can be toggled with SHIFT+ALT+E, which will create shrapnel instead of causing explosive damage.
 
 ### Sticky Bomb
 Sticky explosive grenade based off the British No. 74, with a 5 second timed fuse. After arming, it will stick to the first surface or object it makes contact with, including players and NPCs. It cannot be thrown as far as most grenades.

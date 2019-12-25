@@ -83,7 +83,7 @@ A set of tiny, relatively weak grenades. They can be used on their own, but are 
 * Remote mini-nades are blue and detonates by remote trigger. It is the second weakest mini-nade.
 * Timed mini-nades are yellow and explode 3 seconds after arming. When used as fusing, it instead detonates after 10 seconds. It is the strongest mini-nade.
 
-To use a mini-nade as fusing, simply bump it into a large explosive when held. It will then be stuck to the explosive and can be armed.
+To use a mini-nade as fusing, simply bump it into a large explosive when held. It will then be stuck to the explosive and can be armed. Mini-nades can be disarmed by doing any damage to it.
 
 
 # Large Explosives

@@ -12,20 +12,37 @@ Some explosives are **proximity-based** can distinguish between friend and foe. 
 Most explosives can be defused when armed. To do so, simply press Use (E) on them. The Time Bomb has to be defused when holding the Walk key (ALT+E).
 
 # Small Explosives
+
 ### Detpacks
-Sticky plastic explosives that are remotely triggered, and can unweld or break props and doors. Multiple detpacks near each other will combine their explosion into one much more powerful blast.
+Sticky plastic explosives that are remotely triggered, and can unweld or break props and doors. 
+
+Multiple detpacks near each other will combine their explosion into one much more powerful blast.
 
 ### Land Mines
 Proximity explosives that explode when stepped on. They can be colored for camouflage purposes when arming.
 
 Land mines have friendly detection and will not trigger near allies; however rough handling of it may cause accidental detonation.
 
-### SLAM
+### SLAMs
 Tripwire activated shaped charge explosive. On detonation, sends a stream of lethal shrapnel in the direction of the laser, killing personnel and causing significant damage to vehicles. This can unweld prop vehicles and damage their passengers (even in seats).
 
 SLAMs have friendly detection, and will not detonate when tripped by the owner, their allies, as well as props/vehicles owned by them.
 
 SLAMs, like Mini-nades, can be used to trigger large explosives. This can be done by placing the SLAM on the large explosive and arming the SLAM.
+
+### Mini Bounding Mines
+Proximity explosive that jumps in the air and sprays fragment when triggered. Can only be armed by burying into soft surfaces (grass, dirt, sand, mud).
+
+Bounding mines have friendly detection, and can be disarmed by pressing Use (E).
+
+### Mini Claymore
+Directional proximity explosive that sprays fragment in a cone in front of it. Has friendly detection.
+
+### Satchel Charges
+Explosive detonated by a connected blasting machine. When armed, the blasting machine will be detached and connected to the charge by cable. Triggering the blasting machine again (ALT+E) will detonate the connected explosive.
+
+### TNTs
+Explosive detonated by a simple timed fuse.
 
 # Grenades
 Grenades are a special type of small explosives. They can be thrown very far when held even without a Gravity Gun, and also has a soft throw when thrown with Secondary Attack (RMB).
@@ -34,8 +51,28 @@ Hold the Walk key and press Use (ALT+E) to arm the grenade, which also picks it 
 
 When the grenade is dropped or thrown, its spoon drops and it is fully armed. If one wishes to cook the grenade, quickly double-tappping Use (E) allows oneself to drop the spoon without throwing it.
 
+### Flashbang
+Vision-impairing grenade with a 2 second timed fuse. On detonation, produces a bright light flash that blinds players who see it. Blind duration is dependent on distance, and can be negated by looking away.
+
+### Gas Grenade
+Canister grenade with a 5 second timed fuse. On detonation, sprays gas in every direction. The volume of gas created is one-fourth that of the Fumigator.
+
 ### Frag Grenade
-Fragmentation grenade based off the M67, with a 5 second timed fuse. On detonation, it throws hundreds of lethal shrapnel with a large effective radius.
+Fragmentation grenade based off the American M67, with a 5 second timed fuse. On detonation, it throws hundreds of lethal shrapnel with a large effective radius.
+
+### Impact Grenade
+Explosive grenade based off the British No. 69. It will explode on contact after removal of the safety cap.
+
+### Incendiary Grenade
+Canister grenade with 5 second timed fuse. On detonation, spreads napalm in a short area around itself, creating flames.
+
+### Stick Grenade
+Explosive/fragmentation grenade based off the German Stielhandgranate, with 5 second timed fuse. The stick design allows it to be thrown much further than regular grenades. A fragmentation sleeve can be toggled with SHIFT+ALT+E, which will create shrapnel instead of causing explosive damage.
+
+### Sticky Bomb
+Sticky explosive grenade based off the British No. 74, with a 5 second timed fuse. After arming, it will stick to the first surface or object it makes contact with, including players and NPCs. It cannot be thrown as far as most grenades.
+
+The sticky bomb will do tremendous damage to Simfphys vehicles, making it a great anti-vehicle option.
 
 ### Mini-Nades
 A set of tiny, relatively weak grenades. They can be used on their own, but are primarily used to trigger large explosives.

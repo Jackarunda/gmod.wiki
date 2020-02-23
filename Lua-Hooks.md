@@ -158,7 +158,7 @@ advparts = 20
 ```
 
 ***
-## `JMod_CanFieldHospitalHeal(ent, ply)`
+## `JMod_FieldHospitalHeal(ent, ply)`
 ### Description
 
 This hook is called when a field hospital is about to heal the player.
@@ -174,6 +174,35 @@ The player about to be healed.
 
 
 ### Returns:
-1. **Boolean** `override`
+1. **Boolean** / **Number** `override`
 
 If `false`, the heal will abort. This won't kick the player out - the field hospital will still continue trying to heal the player, running this hook every time.
+
+If override is a number, the amount of health restored this tick will be set to this value (clamped by the player's max health).
+
+***
+## `JMod_MedkitHeal(ply, ent, kit)`
+### Description
+
+This hook is called when a field hospital is about to heal the player.
+
+### Arguments:
+1. **Entity** `ply`
+
+The player using the medkit.
+
+2. **Entity** `ent`
+
+The entity about to be healed. This can be the player themself, an NPC, or a different player.
+
+3. **Weapon** `kit`
+
+The medkit used by the player.
+
+
+### Returns:
+1. **Boolean** / **Number** `override`
+
+If `false`, the heal will abort.
+
+If override is a number, the amount of health restored this tick will be set to this value (clamped by the entity's max health).

@@ -156,3 +156,24 @@ power = 100
 ammo = 300
 advparts = 20
 ```
+
+***
+## `JMod_CanFieldHospitalHeal(ent, ply)`
+### Description
+
+This hook is called when a field hospital is about to heal the player.
+
+### Arguments:
+1. **Entity** `ent`
+
+The field hospital entity.
+
+2. **Entity** `ply`
+
+The player about to be healed.
+
+
+### Returns:
+1. **Boolean** `override`
+
+If `false`, the heal will abort. This won't kick the player out - the field hospital will still continue trying to heal the player, running this hook every time.

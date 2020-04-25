@@ -90,14 +90,14 @@ Explosive/fragmentation grenade based off the German Stielhandgranate, with 5 se
 A fragmentation sleeve can be toggled with SHIFT+ALT+E, which will create shrapnel instead of causing explosive damage.
 
 ### Gebalte Ladung (Bundle Stick Grenade)
-A high explosive grenade with 5 second timed fuse, its name meaning "concentrated charge". The extra payload on this grenade makes it much more powerful, but also harder to throw.
+A high explosive grenade with 5 second timed fuse. The extra payload on this grenade makes it much more powerful, but also harder to throw. Its name in German means "concentrated charge". 
 
 ### Sticky Bomb
 Sticky high explosive grenade based off the British No. 74, with a 5 second timed fuse. After arming, it will stick to the first surface or object it makes contact with, including players and NPCs. It cannot be thrown as far as most grenades.
 
-### Mini-Nades
+# Mini-Nades
 ![](https://imgur.com/es67AgX.jpg)
-A set of tiny, relatively weak grenades. They can be used on their own, but are primarily used to trigger large explosives.
+Mini-Nades are a set of relatively weak grenades. They can be used on their own, but are primarily used to trigger large explosives.
 * Impact mini-nades are black and explode when hitting a surface. When used as fusing, they instead detect velocity change in the large explosive. It is the second strongest mini-nade.
 * Proximity mini-nades are red and explode when enemies are within 80 HU. When used as fusing, the detection range is increased to 120 HU. It is the weakest mini-nade.
 * Remote mini-nades are blue and detonates by remote trigger. It is the second weakest mini-nade.

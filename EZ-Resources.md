@@ -7,11 +7,16 @@ Resources are consumed by entities to function, used to build and upgrade, and s
 ### Advanced Parts
 Advanced Parts are a type of crafting resource for various objects. It is less common, coming in boxes of 20 instead of 100. It is also used to upgrade devices.
 
+### Advanced Textiles
+Advanced Textiles are a type of crafting resource primarily used for armor crafting. Like Adv. Parts, these comes in boxes of 20.
+
 ### Ammo
-Ammo boxes are used by Sentries to fire at things. They can also replenish one magazine's worth of ammo at the cost of 30 rounds for any player weapon.
+Ammo boxes are used by Sentries to fire at things. They can also replenish one magazine's worth of ammo at the cost of 30 rounds for any player weapon. Ammo can be crafted with Parts, Propellant, and Explosives.
 
 ### Antimatter
-Antimatter is a rare and volatile type of resource. It will easily explode when dropped, and cannot be easily ordered from the aid radio. Its only current use is crafting the Micro Blackhole Generator.
+Antimatter is a rare and volatile type of resource used solely for crafting Micro Black Hole generators. It will easily explode when dropped. 
+
+Restricted resources like Antimatter have to be delivered to an Aid Station before you can request it - in practice, this means you will have to wait ~10 minutes after first requesting it.
 
 ### Chemicals
 Chemicals are a type of crafting resource for various objects, with no special use currently.
@@ -19,14 +24,22 @@ Chemicals are a type of crafting resource for various objects, with no special u
 ### Explosives
 Explosives are used as crafting resources for explosives like Landmines and Detpacks. The crate is volatile and will explode when destroyed.
 
+### Fissile Material
+Fissile Material is a rare resource used in the crafting of Nuclear Bombs.
+
+Restricted resources like Fissile Material have to be delivered to an Aid Station before you can request it - in practice, this means you will have to wait ~10 minutes after first requesting it.
+
 ### Fuel
-Fuel s a type of crafting resource for various objects, with no special use currently.
+Fuel is a type of crafting resource for various objects, with no special use currently.
 
 ### Gas
 Gas is a type of crafting resource for various objects, and is also consumed by the Workbench for crafting.
 
 ### Medical Supplies
-Medical supplies are used by Medbays to heal players, and used to craft Medikits.
+Medical supplies are used by Medbays to heal players, and used to craft Medkits. It can be crafted with Adv. Textiles, Chemicals, Adv. Parts and Parts.
+
+## Munitions
+Munition is a type of resource used by Sentries firing grenades. It can be crafted with Parts, Propellant and Explosives.
 
 ### Parts
 Parts are the most commonly used resource. It can be used to repair broken devices, craft various things, and upgrade devices.
@@ -34,9 +47,11 @@ Parts are the most commonly used resource. It can be used to repair broken devic
 ### Power
 Power is used as an energy source for various devices, including Medbays, Aid Radios and Sentries. It is also used in crafting.
 
+### Propellant
+Propellant is a crafting resource primarily used for making Ammo and Munitions.
+
 ### Rations
 Rations are a form of edible resource, represented by Nutrient Boxes. Eating rations grants you very slow health regen, but eating regularly also increases your maximum health.
-
 
 # Using Resources
 Resource boxes can be picked up with the Use key (E). For consuming the resource (Rations and Ammo), hold the Walk key while pressing Use (ALT+E).

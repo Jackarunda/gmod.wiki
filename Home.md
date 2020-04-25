@@ -1,3 +1,4 @@
+![](https://steamuserimages-a.akamaihd.net/ugc/785245071215941628/2883BFE548CC64A9C08C50CA17E5DBCDB5999916/)
 Welcome to the JMod wiki!
 
 JMod is a content pack aimed at providing fun tools and weapons for sandbox and any other gamemode where appropriate. It can also be used in conjunction with other addons, since the crafting system can be configured to create anything.

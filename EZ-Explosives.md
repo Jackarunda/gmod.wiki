@@ -139,7 +139,9 @@ Self-accelerating projectiles with varied payloads. HE missiles have a large bla
 To launch a rocket, first arm it by holding Walk and pressing Use (ALT+E), then type in chat `*launch*` or use concommand `jmod_ez_launch`. Each launch command will fire one missile, in order of arming. This will also remove all constraints, allowing you to weld missiles to vehicles.
 
 # Micro Black Hole Generator
-While not technically an explosive, the Black Hole Generator boasts an unconventional and highly destructive payload, which unfortunately is not instantaneously armed.
+![](https://imgur.com/h6kE4LT.jpg)
+
+While not technically an explosive, the Black Hole Generator boasts an unconventional and highly destructive payload, capable of sucking in objects in a large radius.
 
 ## Obtaining the Black Hole Generator
 
@@ -150,6 +152,7 @@ Unlike most other objects, antimatter cannot be directly ordered by the Aid Radi
 But perhaps the payoff is worth it...
 
 ## Usage and Behavior
+![](https://imgur.com/u22PdVA.jpg)
 
 To use the Black hole Generator, simply double tap Use (E). After it is armed, it will slowly begin to, by its namesake, generate a micro black hole. 
 
@@ -157,5 +160,20 @@ This process will take up to 90 seconds, during which the generator is both unst
 
 After the generator fully readies itself, it creates a micro black hole at the site of the generator, which slowly grows in size. Nearby objects and beings will experience an increasingly stronger pull force towards it, and is removed from existence if sucked in. At the tail end of its lifespan, the black hole will also emit lethal radiation, doing high damage to living beings within radius, before finally disappearing in a flash.
 
-
 # Nuclear Bombs
+![](https://imgur.com/4VUt082.jpg)
+How about some atomic power! Don't let the small sizes of these explosives fool you - they have incredibly large effective radii, and can deliver lethal radioactive clouds even further. Truly a doomsday weapon for the most malicious of players.
+
+## Obtaining Nukes
+![](https://imgur.com/S3qLyiR.jpg)
+Outside of sandbox, Nukes can be crafted with the Build Kit. Like the Black Hole Generator, nuclear bombs require a restricted crafting material, Fissile Material. One box contains 10 material; A **Nano Nuclear Bomb** requires 5, a **Micro Nuclear Bomb** requires 10, and a **Thermonuclear Bomb** requires 20.
+
+## Usage and Behavior
+![](https://imgur.com/2aZiMsv.jpg)
+Nuclear Bombs can be detonated by impact or by remote trigger. On detonation, they will produce a glorious mushroom cloud, utterly destroy everything within its blast radius, and spread invisible radioactive dust that will make players sick.
+
+The Nano Nuclear Bomb has an initial blast radius of 600 HU, and a shockwave up to 5000 HU.
+
+The Micro Nuclear Bomb has an initial blast radius of 1500 HU, and a shockwave up to 16000 HU.
+
+The Theromonuclear Bomb... Let's just say you won't survive that. Also, we recommend turning your headphones down.

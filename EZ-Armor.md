@@ -45,7 +45,7 @@ A pair of goggles that provide highlighting to living targets. Power is limited 
 ![](https://github.com/Jackarunda/gmod/blob/master/materials/entities/ent_jack_gmod_ezarmor_headset.png)
 `5 Weight, 50 Durability`
 
-A headset that allows for secret communication. When toggled on, only players in the same team as you can see your chat messages or hear your voice chat. Toggle this on and off by typing `*headset*` in chat or by using concommand `jmod_ez_headset`.
+A headset that allows for secret communication. When toggled on, only players designated as friends in `jmod_friends` can see your chat messages or hear your voice chat. Toggle this on and off by typing `*headset*` in chat or by using concommand `jmod_ez_headset`.
 
 ## Helmets (Head)
 

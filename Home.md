@@ -5,3 +5,7 @@ JMod is a content pack aimed at providing fun tools and weapons for sandbox and 
 The primary focus of this addon are the EZ items, though stuff from Jackarunda's past addons are also included (they will not be continued except bugfixes).
 
 You can select a relevant tab to the right for more information.
+
+Find this addon on the [Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1919689921).
+
+A list of images used for the wiki is maintained [here](https://imgur.com/a/fw5b5UP).

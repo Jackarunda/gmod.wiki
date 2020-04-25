@@ -1,3 +1,4 @@
+![](https://imgur.com/yubkec2.jpg)
 One of the latest additions to JMod is the reworked armor system (not to be confused with JIDS armor). These armor pieces have many equip regions, have durability and weight, and provide a balanced set of protective gear.
 
 # Usage and Behavior

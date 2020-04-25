@@ -31,17 +31,20 @@ Bulletproof steel face mask that completely blocks bullets from hitting the face
 ### Night Vision Goggles
 ![](https://github.com/Jackarunda/gmod/blob/master/materials/entities/ent_jack_gmod_ezarmor_nvgs.png)
 `5 Weight, 50 Durability`
+
 A pair of goggles that provide visibility in the dark. Power is limited and will eventually run out. Toggle them on and off by typing `*mask*` in chat or by using concommand `jmod_ez_mask`.
 
 ### Thermal Goggles
 ![](https://github.com/Jackarunda/gmod/blob/master/materials/entities/ent_jack_gmod_ezarmor_thermals.png)
 `5 Weight, 50 Durability`
+
 A pair of goggles that provide highlighting to living targets. Power is limited and will eventually run out. Toggle them on and off by typing `*mask*` in chat or by using concommand `jmod_ez_mask`.
 
 ## Ears
 ### Headset
 ![](https://github.com/Jackarunda/gmod/blob/master/materials/entities/ent_jack_gmod_ezarmor_headset.png)
 `5 Weight, 50 Durability`
+
 A headset that allows for secret communication. When toggled on, only players in the same team as you can see your chat messages or hear your voice chat. Toggle this on and off by typing `*headset*` in chat or by using concommand `jmod_ez_headset`.
 
 ## Helmets (Head)

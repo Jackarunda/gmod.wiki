@@ -38,7 +38,7 @@ Gas is a type of crafting resource for various objects, and is also consumed by 
 ### Medical Supplies
 Medical supplies are used by Medbays to heal players, and used to craft Medkits. It can be crafted with Adv. Textiles, Chemicals, Adv. Parts and Parts.
 
-## Munitions
+### Munitions
 Munition is a type of resource used by Sentries firing grenades. It can be crafted with Parts, Propellant and Explosives.
 
 ### Parts

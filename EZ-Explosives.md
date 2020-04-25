@@ -9,10 +9,10 @@ Some explosives are **remotely detonated**, like detpacks and remote mini-nades.
 
 Some explosives are **proximity-based** can distinguish between friend and foe. To specify which players or teams are considered your ally, use the concommand `jmod_friends`.
 
-Most explosives can be defused when armed. To do so, simply press Use (E) on them. The Time Bomb has to be defused when holding the Walk key (ALT+E).
+Most explosives can be **defused** when armed. To do so, simply press Use (E) on them. The Time Bomb has to be defused when holding the Walk key (ALT+E).
 
 # Small Explosives
-
+![](https://imgur.com/vckkPEO.jpg)
 ### Detpacks
 Sticky plastic explosives that are remotely triggered, and can unweld or break props and doors. 
 
@@ -41,27 +41,45 @@ Directional proximity explosive that sprays fragment in a cone in front of it. H
 ### Satchel Charges
 Explosive detonated by a connected blasting machine. When armed, the blasting machine will be detached and connected to the charge by cable. Triggering the blasting machine again (ALT+E) will detonate the connected explosive.
 
-### TNTs
-Explosive detonated by a simple timed fuse.
+### Vehicle Mines
+Heavy duty proximity explosive, also known as an AT mine. This mine will only trigger if a non-friendly vehicle comes within range, and is powerful enough to disable most tanks.
+
+Vehicle Mines have friendly detection and will not trigger on its owner, allies, and any vehicles they are in.
+
+# Pyrotechnic Explosives
+![](https://imgur.com/zriQ3lc.jpg)
+Pyrotechnic explosives are a special class of explosives that are triggered by an ignited fuse. Black powder lines formed by powder kegs can be used to trigger these explosives. Currently, this only includes Powder kegs, TNTs and Dynamites, and the latter two can also be ignited directly.
+
+### Powder keg
+A barrel of gunpowder. The powder keg cannot be triggered directly, but requires a black powder line leading to it.
+
+Hold the Walk key and press Use (ALT+E) to unseal the keg. The keg will drop black powder to the ground, which can then be used to form a line. Hold Walk and press Use (ALT+E) to ignite the powder, or simply Use (E) to sweep away powder on the ground.
+
+### TNT
+An explosive detonated by a 10-second pyrotechnic fuse. 
+
+### Dynamite
+A small explosive stick detonated by a 7-second pyrotechnic fuse. It has similar properties to a grenade, and can be thrown far.
 
 # Grenades
+![](https://imgur.com/tde8UbV.jpg)
 Grenades are a special type of small explosives. They can be thrown very far when held even without a Gravity Gun, and also has a soft throw when thrown with Secondary Attack (RMB).
 
-Hold the Walk key and press Use (ALT+E) to arm the grenade, which also picks it up. Left click to perform a hard throw and right click to perform a soft throw, or press Use (E) again to drop it. 
+Hold the Walk key and press Use (ALT+E) to prime the grenade, which also picks it up. Left click to perform a hard throw and right click to perform a soft throw. Press Use (E) again to drop it. 
 
-When the grenade is dropped or thrown, its spoon drops and it is fully armed. If one wishes to cook the grenade, quickly double-tappping Use (E) allows oneself to drop the spoon without throwing it.
+When the grenade is dropped or thrown, its spoon drops and it is fully armed. If one wishes to cook the grenade, quickly double-tapping Use (E) can drop the spoon without throwing it.
 
 ### Flashbang
 Vision-impairing grenade with a 2 second timed fuse. On detonation, produces a bright light flash that blinds players who see it. Blind duration is dependent on distance, and can be negated by looking away.
 
 ### Gas Grenade
-Canister grenade with a 5 second timed fuse. On detonation, sprays gas in every direction. The volume of gas created is one-fourth that of the Fumigator.
+Canister grenade with a 5 second timed fuse. On detonation, sprays poisonous gas in every direction. The volume of gas created is one-fourth that of the Fumigator.
 
 ### Frag Grenade
 Fragmentation grenade based off the American M67, with a 5 second timed fuse. On detonation, it throws hundreds of lethal shrapnel with a large effective radius.
 
 ### Impact Grenade
-Explosive grenade based off the British No. 69. It will explode on contact after removal of the safety cap.
+High explosive grenade based off the British No. 69 (nice). It will explode on contact after removal of the safety cap.
 
 ### Incendiary Grenade
 Canister grenade with 5 second timed fuse. On detonation, spreads napalm in a short area around itself, creating flames.
@@ -71,12 +89,14 @@ Explosive/fragmentation grenade based off the German Stielhandgranate, with 5 se
 
 A fragmentation sleeve can be toggled with SHIFT+ALT+E, which will create shrapnel instead of causing explosive damage.
 
-### Sticky Bomb
-Sticky explosive grenade based off the British No. 74, with a 5 second timed fuse. After arming, it will stick to the first surface or object it makes contact with, including players and NPCs. It cannot be thrown as far as most grenades.
+### Gebalte Ladung (Bundle Stick Grenade)
+A high explosive grenade with 5 second timed fuse, its name meaning "concentrated charge". The extra payload on this grenade makes it much more powerful, but also harder to throw.
 
-The sticky bomb will do tremendous damage to Simfphys vehicles, making it a great anti-vehicle option.
+### Sticky Bomb
+Sticky high explosive grenade based off the British No. 74, with a 5 second timed fuse. After arming, it will stick to the first surface or object it makes contact with, including players and NPCs. It cannot be thrown as far as most grenades.
 
 ### Mini-Nades
+![](https://imgur.com/es67AgX.jpg)
 A set of tiny, relatively weak grenades. They can be used on their own, but are primarily used to trigger large explosives.
 * Impact mini-nades are black and explode when hitting a surface. When used as fusing, they instead detect velocity change in the large explosive. It is the second strongest mini-nade.
 * Proximity mini-nades are red and explode when enemies are within 80 HU. When used as fusing, the detection range is increased to 120 HU. It is the weakest mini-nade.
@@ -87,6 +107,7 @@ To use a mini-nade as fusing, simply bump it into a large explosive when held. I
 
 
 # Large Explosives
+![](https://imgur.com/qeqcPCN.jpg)
 Large explosives are more powerful and have noticeably different behavior among each other.
 
 ### Fougasse Mine
@@ -98,6 +119,24 @@ Poisonous gas canister with 5 second timed fuse. When detonated, it leaks its co
 ### Time Bomb
 Powerful sticky plastic explosive with variable timed fuse. Defusal of the timed bomb is not instantaneous and requires multiple interactions, scaling with the initial time set. 
 
+### Bombs (Small, Large, Mega)
+High explosive impact bombs of varying sizes, intended to be dropped from aircraft.
+
+Bombs have low drag and tends to travel in an arc. They can be welded to aircraft and dropped by typing `*bomb*` in chat or using concommand `jmod_ez_bombdrop`. This will remove all constraints the bomb has and releases it.
+
+### Cluster Bomb
+Canister bomb that carries small bomblets. When falling and close to the ground, it will automatically spray bomblets in a cone radius in front of it.
+
+### Incendiary Bomb
+Canister bomb that carries napalm. When falling and close to the ground, it will automatically spray napalm in a cone radius in front of it.
+
+### Thermobaric Bomb
+Canister bomb that carries a fuel-oxidizer mix, also known as fuel-air bombs or aerosol bombs. On detonation, it creates a large shockwave effective against fortifications.
+
+### Rockets (HE, HEAT)
+Self-accelerating projectiles with varied payloads. HE missiles have a large blast radius, while HEAT missiles have a small, directional blast that penetrates walls and armor.
+
+To launch a rocket, first arm it by holding Walk and pressing Use (ALT+E), then type in chat `*launch*` or use concommand `jmod_ez_launch`. Each launch command will fire one missile, in order of arming. This will also remove all constraints, allowing you to weld missiles to vehicles.
 
 # Micro Black Hole Generator
 While not technically an explosive, the Black Hole Generator boasts an unconventional and highly destructive payload, which unfortunately is not instantaneously armed.
@@ -117,3 +156,6 @@ To use the Black hole Generator, simply double tap Use (E). After it is armed, i
 This process will take up to 90 seconds, during which the generator is both unstable and vulnerable. Damaging it during this process will likely disable the device permanently.
 
 After the generator fully readies itself, it creates a micro black hole at the site of the generator, which slowly grows in size. Nearby objects and beings will experience an increasingly stronger pull force towards it, and is removed from existence if sucked in. At the tail end of its lifespan, the black hole will also emit lethal radiation, doing high damage to living beings within radius, before finally disappearing in a flash.
+
+
+# Nuclear Bombs

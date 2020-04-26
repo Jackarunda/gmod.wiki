@@ -62,4 +62,4 @@ To use a resource on an object, simply bump the box into the object while holdin
 
 When using resource to craft with the Build Kit or Workbench, put the boxes nearby and they will be detected and consumed automatically.
 
-Resource Crates can store large amounts of one type of resource. Simply bump the boxes into it, and press Use (E) to retrieve them.
+**Resource Crates** can store large amounts of one type of resource. Simply bump the boxes into it, and press Use (E) to retrieve them.

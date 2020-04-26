@@ -1,4 +1,4 @@
-JMod is an addon with a wide variety of features, which can be overwhelming for a beginner. Here are some things you can do to familiar yourself with how entities in the addon behave.
+JMod is an addon with a wide variety of features, which can be overwhelming for a beginner. Here are some things you can do to familiarize yourself with how entities in the addon behave.
 
 # Throwing a grenade
 Let's start simple - we will spawn a grenade, prime it, and toss it at some bad guys.

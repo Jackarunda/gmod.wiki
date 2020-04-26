@@ -87,3 +87,51 @@ You should see your selected item on the HUD. All you have to do now is left cli
 ![The answer? Use a gun. And if that don't work, use more gun.](https://imgur.com/V4fTRId.jpg)
 
 Boom! The resources were consumed and your **Sentry** is ready to go. Quite simple, isn't it? The **Workbench** operates on similar principles, except it is an entity instead of a SWEP. But let's not get distracted, because we have a Sentry in front of us, and I haven't gotten to teaching you how to use that yet...
+
+# Operating a Sentry
+
+What a transition! You have a **Sentry** and you want to shoot some bastards. That's easy - press Use on the Sentry to turn it on. The Sentry will automatically target any hostile NPCs.
+
+![](https://imgur.com/iFB5GIS.jpg)
+
+![](https://imgur.com/v5kHU2F.jpg)
+
+Job well done! The sentry consumes resources to function: **Ammo** for obvious purposes and **Power**, for equally obvious reasons. If you don't replenish Ammo and Power, the Sentry eventually shuts down or runs dry. That's not good!
+
+Restocking is easy. Pick up the resource entity with Use, then touch the Sentry with it. If your Sentry had an unfortunate encounter with a grenade or something and is destroyed, you can repair it this way with a box of Parts as well.
+
+![](https://imgur.com/jnYjUzH.jpg)
+
+Now, let's talk about making your Sentry more powerful. When trying it out you no doubt realized it fires and aims quite slowly. As it turns out, you can solve that with the **Build Kit**!
+
+Spawn a box of Parts and a box of Adv. Parts next to the Sentry. Take out the Build Kit, and hold Left Mouse on the Sentry - you will see progress slowly build up. Eventually, the upgrade will be complete!
+
+![](https://imgur.com/WoMcXl7.jpg)
+
+![](https://imgur.com/Hxpv7Yy.jpg)
+
+There are a total of 4 upgrades you can make to the Sentry, with the max level improving all states by 100%. The Automated Field Hospital can also be upgraded like this. 
+
+If you are a filthy cheater (and admin), use concommand `jmod_insta_upgrade` while looking at the Sentry to upgrade it without spending resources or time.
+
+You've created quite the killing machine now. But did you know you can customize it even further, turning it into a sniper, shotgun or even grenade launcher?
+
+Take out the Build Kit, spawn a box of Parts next to the Sentry, hold Walk and Left Click on the Sentry. You will bring up a modification interface.
+
+![](https://imgur.com/9Iqmh6X.jpg)
+
+The catch to modifying your Sentry is that everything has a cost. If you want to improve one attribute, you must sacrifice another to get the points. You can also change the projectile fired on the lower left. In some cases this will change the ammo used - HE Grenades use Munitions, and Pulse Laser draws from the Power pool of the Sentry.
+
+Let's make our Sentry into a sniper - high range, accuracy and damage, but low turning rate, max ammo and armor.
+
+![](https://imgur.com/6qaC2mV.jpg)
+
+Look at it go! But before you start deploying them all over your secret base, you need to learn how to add a player as an friend. By default, only players in your team is considered a friend (and in Sandbox this means nobody). Sentries won't fire at your friends, and proximity-based explosives like mines and SLAMs won't explode on your friends.
+
+Open the friends menu with `jmod_friends`. You will be able to see a list of online players here, and choose whoever you want as a friend. There's none here because I have no friends.
+
+![](https://imgur.com/wEsKU8W.jpg)
+
+And that's all there is to the Sentry! The Quick Start guide ends here, but if you are ever confused about how an entity works, find it on the pages to the right and you will see a brief overview on the operations and functionality of everything JMod has to offer.
+
+Have fun!

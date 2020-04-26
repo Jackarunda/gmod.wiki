@@ -1,7 +1,7 @@
 ![](https://imgur.com/R4TxkMb.jpg)
-Several types of resources exist in JMod, each represented by 1 respective entity. 
+Several types of resources exist in JMod, each represented by 1 respective entity. Each entity holds an abstract amount of resource, usually 100, which can be depleted by other entities.
 
-Resources are consumed by entities to function, used to build and upgrade, and some also have their own functionality.
+Resources are consumed by entities to function, used to build, craft or upgrade; some also have their own functionality.
 
 # Resource Types
 
@@ -55,10 +55,11 @@ Propellant is a crafting resource primarily used for making Ammo and Munitions.
 Rations are a form of edible resource, represented by Nutrient Boxes. Eating rations grants you very slow health regen, but eating regularly also increases your maximum health.
 
 # Using Resources
+![](https://imgur.com/gbXutKf.jpg)
 Resource boxes can be picked up with the Use key (E). For consuming the resource (Rations and Ammo), hold the Walk key while pressing Use (ALT+E).
 
 To use a resource on an object, simply bump the box into the object while holding it. The result will change depending on what entity and resource were used.
 
-When using resource to craft with the Build Kit or Workbench, simply put the boxes nearby and they will be consumed automatically.
+When using resource to craft with the Build Kit or Workbench, put the boxes nearby and they will be detected and consumed automatically.
 
 Resource Crates can store large amounts of one type of resource. Simply bump the boxes into it, and press Use (E) to retrieve them.

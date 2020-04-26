@@ -1,3 +1,4 @@
+![](https://imgur.com/AelCeCA.jpg)
 Some JMod entities can be picked up and used by the player in their hands. These still start out in entity form and needs to be picked up, but they can also be dropped by holding Walk and right clicking (ALT+RMB).
 
 # Build Kit

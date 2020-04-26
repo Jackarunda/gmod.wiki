@@ -134,4 +134,6 @@ Open the friends menu with `jmod_friends`. You will be able to see a list of onl
 
 And that's all there is to the Sentry! The Quick Start guide ends here, but if you are ever confused about how an entity works, find it on the pages to the right and you will see a brief overview on the operations and functionality of everything JMod has to offer.
 
+Also check out the [FAQ page](https://github.com/Jackarunda/gmod/wiki/Frequently-Asked-Questions) if you have a question.
+
 Have fun!

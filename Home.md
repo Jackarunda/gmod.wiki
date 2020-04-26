@@ -5,6 +5,6 @@ JMod [(Workshop link here)](https://steamcommunity.com/sharedfiles/filedetails/?
 
 The primary focus of this addon are the EZ items, though stuff from Jackarunda's past addons are also included (they will not be continued except bugfixes).
 
-If you aren't sure where to begin, take a look at the [Quick Start page](https://github.com/Jackarunda/gmod/wiki/Quick-Start); or select a relevant tab to the right for more information.
+If you aren't sure where to begin, take a look at the [Quick Start page](https://github.com/Jackarunda/gmod/wiki/Quick-Start), the [FAQ page](https://github.com/Jackarunda/gmod/wiki/Frequently-Asked-Questions), or select a relevant tab to the right for more information.
 
 A list of images used for the wiki is maintained [here](https://imgur.com/a/fw5b5UP).

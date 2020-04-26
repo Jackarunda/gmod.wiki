@@ -1,3 +1,4 @@
+![](https://imgur.com/R4TxkMb.jpg)
 Several types of resources exist in JMod, each represented by 1 respective entity. 
 
 Resources are consumed by entities to function, used to build and upgrade, and some also have their own functionality.

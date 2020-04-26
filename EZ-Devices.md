@@ -1,3 +1,4 @@
+![](https://imgur.com/rtEbkVw.jpg)
 # Using Devices
 All devices (except the Workbench) are electronics and require power to function. Press Use (E) to turn them on, after which it will come online and start draining power. You can also turn them off the same way to preserve power.
 

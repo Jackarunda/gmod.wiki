@@ -25,3 +25,35 @@ You have _primed_ the grenade. You can keep holding the grenade and it won't exp
 **Pa-pow!** You've just thrown your first grenade.
 
 You may have noticed that in addition to the explosion, a lot of what looked like bullets were flying out. This is because this is a _**Frag**_ (fragmentation) **Grenade**. JMod has a lot of unique explosives each with their own quirks. If you're not sure what something does, you can always refer to this wiki.
+
+# Deploying a Detpack
+
+Now let's move onto an explosive that is slightly tricker to set up - the **Detpack** (C4).
+
+![This model tends to black out sometimes, it's a lighting bug. Think of it as camoflauge.](https://imgur.com/xve1hQh.jpg)
+ 
+The **Detpack** is a versatile plastic explosive. It has two special properties - it is **sticky**, and it can be **remote detonated**. Let's look at how to stick this first.
+
+Pick up the Detpack, but take note to **_Hold_** the Use key. Keep holding it and walk towards where you want to stick it on, and then release Use.
+
+![One big fucking hole, coming right up!](https://imgur.com/nagHXR9.jpg)
+
+If you've done it successfully, you can walk away and the Detpack will stay on the wall or prop. In fact, it is welded to the other end - too much force or the Physgun will make it come off.
+
+Now, arm the Detpack like you did with the grenade - hold Walk and press Use (ALT+E with default binds). Nothing will happen just yet; remember that Detpacks are **remote detonated**.
+
+How to remote detonate, you ask? It's simple: type _in chat_ `*trigger*`, with asterisks. You can also use a concommand `jmod_ez_trigger`, and bind it to some key.
+
+![Aww, where's the hole?](https://imgur.com/MqbibWS.jpg)
+
+A respectful boom, but it seems that the props haven't come off. This is because that the Detpack has another property - individually, each Detpack has a weak explosion, but if you put many of them together, they form one exponentially powerful explosion.
+
+Go ahead and stack as many as you want. You only need to arm one of them.
+
+![One **big** fucking hole, coming right up...](https://imgur.com/la05iiv.jpg)
+
+![Oh my, too big.](https://imgur.com/ViAG92t.jpg)
+
+The combined explosion has destroyed all props that were there! 
+
+Most explosions in JMod are capable of _un-welding_ and _destroying_ doors and props, depending on the prop's mass and the explosion's strength. The Detpack is especially flexible since you get to control the size of the explosion!

@@ -1,3 +1,6 @@
+### Q: Where are the legacy entities?
+As of the Refactor update, JMod Legacy entities have been moved to their own addon. It will remain unmaintained except for bugfixes.
+
 ### Q: How to arm the various bombs in Legacy Explosives?
 Most legacy explosives require you to acquire fusing kits. You can get them by spawning the **Fusing Equipment** entity in the **LEGACY Misc.** tab, then interacting with it to get fuses. After that, you will be able to arm bombs (using the 5 fuses you carry).
 

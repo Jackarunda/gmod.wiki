@@ -8,7 +8,8 @@ JMod_AdditionalArmorTable["my new piece"]={
 	def=5,
 	dur=10,
 	ang=Angle(0,0,0),
-	pos=Vector(1,2,3)
+	pos=Vector(1,2,3),
+	--etc
 }
 ```
 

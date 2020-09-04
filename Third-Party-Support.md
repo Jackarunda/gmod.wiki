@@ -3,7 +3,7 @@
 ```
 JMod_AdditionalArmorTable = JMod_AdditionalArmorTable or {}
 
-JMod_AdditionalArmorTable["my new piece"]={
+JMod_AdditionalArmorTable["my new piece"] = {
 	mdl="gewhr",
 	def=5,
 	dur=10,

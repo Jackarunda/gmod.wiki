@@ -1,10 +1,28 @@
 JMod is an addon with a wide variety of features, which can be overwhelming for a beginner. Here are some things you can do to familiarize yourself with how entities in the addon behave.
 
-# Throwing a grenade
-Let's start simple - we will spawn a grenade, prime it, and toss it at some bad guys.
+# Using your Weaponry
+The very start - How to use and load your guns.
 
 Before that though, you should check your **Walk** key is bound. This is usually Left Alt - to verify, go into options, scroll to the bottom and look for _Walk (Move Slowly)_. If it isn't set yet, do so now. You can also type in console `bind alt +walk`.
 ![Real men bind their walk key to _right_ alt.](https://imgur.com/gaRqPEH.jpg)
+
+Many guns have several different firing modes, damage ranges, and preferred situations about them, some more usable then others, and a few even being nothing but novelty. No less, they're all very dangerous when in their proper situations. 
+![Unlike most, your weapons will be obtained from the entities spawn menu.](https://cdn.discordapp.com/attachments/293184007204634624/783404166667567145/unknown.png)
+
+Whenever you obtain your weapon, rather then being put into your hands, it will rather drop right in front of you. This is as simple as going up to it and pressing E to pick it up.
+![It's so simple-](https://cdn.discordapp.com/attachments/293184007204634624/783405745202790460/unknown.png)
+![-A baby could do it!](https://cdn.discordapp.com/attachments/293184007204634624/783405947724234793/unknown.png)
+
+You may, however, notice your gun isn't loaded. To load them is as simple as obtaining yourself an **EZ Ammo Box** to fill up the ammo of your ordinary weaponry. All you have to do is walk up to it with the gun out and press Alt+E! It even works for non-Jmod brand weapons!
+![Just like that, you got ammo to use!](https://cdn.discordapp.com/attachments/293184007204634624/783406792226766898/unknown.png)
+
+Don't forget however, that explosive-based weaponry cannot use the EZ ammo box. Instead, you require the use of a **EZ Munitions Box!**
+![BEWARE BACKBLAST!](https://cdn.discordapp.com/attachments/293184007204634624/783407757969063977/unknown.png)
+
+Just like that, you've made yourself into a One man Army, complete with bullets and explosives! Speaking of explosives-
+
+# Throwing a grenade
+Let's continue with the basics - we will spawn a grenade, prime it, and toss it at some bad guys.
 
 Find the grenades in **JMod - EZ Explosives**. I chose the **Frag Grenade**, but any grenade should suffice.
 ![Ooh, look at all these things that go boom!](https://imgur.com/I7spwFN.jpg)

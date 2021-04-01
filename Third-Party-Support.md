@@ -27,3 +27,14 @@ JMod_BackupArmorRepairRecipes["My Armor Piece"] = {
     penises=29857839
 }
 ```
+# Gas- or toxic-particle- based weapons
+If you're trying to get your bioweapons from your addon to work properly with jmod's gasmasks or suits, you can use the convenience functions:
+```
+local FaceProtection, SkinProtection = JMod_GetArmorBiologicalResistance(ply, typ)
+```
+which takes a player and the type of resistance you're trying to gauge. The only supported types are DMG_NERVEGAS and DMG_RADIATION. Most gas-based weapons should use DMG_NERVEGAS. The function returns FaceProtection and SkinProtection as a tuple, where 0 is no protection and 1 is perfect protection for each.
+Likewise, you can easily deplete the armor's chemical charge (like for gasmasks, respirators and simple hazmat suits) by calling:
+```
+JMod_DepleteArmorChemicalCharge(ply,amt)
+```
+Keep in mind that the amt should generally be a very small amount, like `.02`. Most the JMod chemical air filters only have a chem charge on the order of a dozen or so.

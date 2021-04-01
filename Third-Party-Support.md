@@ -32,7 +32,7 @@ If you're trying to get your bioweapons from your addon to work properly with jm
 ```
 local FaceProtection, SkinProtection = JMod_GetArmorBiologicalResistance(ply, typ)
 ```
-which takes a player and the type of resistance you're trying to gauge. The only supported types are DMG_NERVEGAS and DMG_RADIATION. Most gas-based weapons should use DMG_NERVEGAS. JMod's default armors assume that DMG_RADIATION is some kind of particulate-based toxin, like fallout or virus particles. The function returns FaceProtection and SkinProtection as a tuple, where 0 is no protection and 1 is perfect protection for each.
+which takes a player and the type of resistance you're trying to gauge. The only supported types are DMG_NERVEGAS and DMG_RADIATION. JMod's default armors assume that DMG_RADIATION is some kind of particulate-based toxin, like radioactive fallout or virus particles, whereas DMG_NERVEGAS is a molecular vapor. The function returns FaceProtection and SkinProtection as a tuple, where 0 is no protection and 1 is perfect protection for each.
 Likewise, you can easily deplete the armor's chemical charge (like for gasmasks, respirators and simple hazmat suits) by calling:
 ```
 JMod_DepleteArmorChemicalCharge(ply, amt)

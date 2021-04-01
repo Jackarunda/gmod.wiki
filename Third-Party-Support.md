@@ -28,7 +28,7 @@ JMod_BackupArmorRepairRecipes["My Armor Piece"] = {
 }
 ```
 # Gas- or toxic-particle- based weapons
-If you're trying to get your bioweapons from your addon to work properly with jmod's gasmasks or suits, you can use the convenience functions:
+If you're trying to get your bioweapons from your addon to work properly with jmod's gasmasks or suits, you can use the shared convenience functions:
 ```
 local FaceProtection, SkinProtection = JMod_GetArmorBiologicalResistance(ply, typ)
 ```

@@ -12,7 +12,8 @@ Advanced Parts are a type of crafting resource for various objects. It is less c
 Advanced Textiles are a type of crafting resource primarily used for armor crafting. Like Adv. Parts, these comes in boxes of 20.
 
 ### Ammo
-Ammo boxes are used by Sentries to fire at things. They can also replenish one magazine's worth of ammo at the cost of 30 rounds for any player weapon. Ammo can be crafted with Parts, Propellant, and Explosives.
+Ammo boxes are used by Sentries to fire at things. They can also replenish one magazine's worth of ammo at the cost of 30 rounds for any player weapon via the ALT+E key combo unless your weapon has been blacklisted from doing such. Ask a server owner/dev about that.
+Ammo can be crafted with Parts, Propellant, and Explosives.
 
 ### Antimatter
 Antimatter is a rare and volatile type of resource used solely for crafting Micro Black Hole generators. It will easily explode when dropped. 
@@ -40,7 +41,8 @@ Gas is a type of crafting resource for various objects, and is also consumed by 
 Medical supplies are used by Medbays to heal players, and used to craft Medkits. It can be crafted with Adv. Textiles, Chemicals, Adv. Parts and Parts.
 
 ### Munitions
-Munition is a type of resource used by Sentries firing grenades. It can be crafted with Parts, Propellant and Explosives.
+Munition is a type of resource used by Sentries firing grenades. It can be crafted with Parts, Propellant and Explosives. 
+Munitions can also resupply weapons such as grenade launchers, rocket launchers, and other weapons that are on a munitions-only list in the config. Again, server owners/devs are typically keepers of such information.
 
 ### Parts
 Parts are the most commonly used resource. It can be used to repair broken devices, craft various things, and upgrade devices.

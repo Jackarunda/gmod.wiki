@@ -21,8 +21,10 @@ You need to have an autorun Lua file. Either place one in `garrysmod/lua/autorun
 -- Autorun file
 AddCSLuaFile()
 
-JMOD_LUA_CONFIG.BuildFuncs = {
-    spawnMyThing = function(playa, position, angles)
+JMOD_LUA_CONFIG = JMOD_LUA_CONFIG or {}
+JMOD_LUA_CONFIG.BuildFuncs = JMOD_LUA_CONFIG.BuildFuncs or {}
+
+JMOD_LUA_CONFIG.BuildFuncs["myThing"] = function(playa, position, angles)
         local Ent = ents.Create("my_special_thing")
         Ent:SetModel("models/mymodel.mdl")
         Ent:SetPos(position)
@@ -30,7 +32,6 @@ JMOD_LUA_CONFIG.BuildFuncs = {
         Ent.Owner=playa
         Ent:Spawn()
     end
-}
 ```
 
 After that, you can use the name of the function as part of the config file, as follows:

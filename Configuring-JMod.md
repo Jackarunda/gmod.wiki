@@ -48,27 +48,20 @@ After that, you can use the name of the function as part of the config file, as 
 }
 ```
 
-## Armor Offsets (upcoming)
+## Armor Offsets
 
-JMod's armor may not fit properly on every model. Armor offsets allow you to define custom position, angles and scale for armor on specific playermodels so that they look good.
+JMod's armor may not fit properly on every playermodel. Armor offsets allow you to define custom position, angles and scale for armor on specific playermodels so that they look good.
 
-The table follows the format of `JMod_ArmorTable` with the outermost table being the playermodel. That is to say,
+The table follows the format of `JMod.ArmorTable` with the outermost table being the playermodel. That is to say,
 ```lua
 JMOD_LUA_CONFIG.ArmorOffsets["player_model_file.mdl"] = {
-    Face={
-        ["GasMask"]={
-            siz=Vector(1,1,1),
-            pos=Vector(0,1.7,0),
-            ang=Angle(100,180,90),
-        },
-	["BallisticMask"]={
-            siz=Vector(1,1,1),
-            pos=Vector(5,-68,0),
-            ang=Angle(92,180,90),
-	}
-    },
+    ["GasMask"]={
+        siz=Vector(1,1,1),
+        pos=Vector(0,1.7,0),
+        ang=Angle(100,180,90),
+    }
     -- etc.
 }
 ```
 
-As with build functions, the best practice is to have your own autorun file. You can find all existing armor values in `jmod_shared.lua`, and edit the values from there.
+As with build functions, the best practice is to have your own autorun file. You can find all existing armor values in `lua/jmod/sh_armor.lua`, and edit the values from there.

@@ -21,10 +21,10 @@ You need to have an autorun Lua file. Either place one in `garrysmod/lua/autorun
 -- Autorun file
 AddCSLuaFile()
 
-JMOD_LUA_CONFIG = JMOD_LUA_CONFIG or {}
-JMOD_LUA_CONFIG.BuildFuncs = JMOD_LUA_CONFIG.BuildFuncs or {}
+JMod.LuaConfig = JMod.LuaConfig or {}
+JMod.LuaConfig.BuildFuncs = JMod.LuaConfig.BuildFuncs or {}
 
-JMOD_LUA_CONFIG.BuildFuncs["myThing"] = function(playa, position, angles)
+JMod.LuaConfig.BuildFuncs["myThing"] = function(playa, position, angles)
         local Ent = ents.Create("my_special_thing")
         Ent:SetModel("models/mymodel.mdl")
         Ent:SetPos(position)
@@ -54,7 +54,9 @@ JMod's armor may not fit properly on every playermodel. Armor offsets allow you 
 
 The table follows the format of `JMod.ArmorTable` with the outermost table being the playermodel. That is to say,
 ```lua
-JMOD_LUA_CONFIG.ArmorOffsets["player_model_file.mdl"] = {
+JMod.LuaConfig.ArmorOffsets = JMod.LuaConfig.ArmorOffsets or {}
+
+JMod.LuaConfig.ArmorOffsets["player_model_file.mdl"] = {
     ["GasMask"]={
         siz=Vector(1,1,1),
         pos=Vector(0,1.7,0),

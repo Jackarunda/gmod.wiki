@@ -25,7 +25,7 @@ JMod = JMod or {}
 JMod.LuaConfig = JMOD_LUA_CONFIG or {}
 JMod.LuaConfig.BuildFuncs = JMod.LuaConfig.BuildFuncs or {}
 
-JMod.LuaConfig.BuildFuncs["myThing"] = function(playa, position, angles)
+JMod.LuaConfig.BuildFuncs["spawnMyThing"] = function(playa, position, angles)
         local Ent = ents.Create("my_special_thing")
         Ent:SetModel("models/mymodel.mdl")
         Ent:SetPos(position)

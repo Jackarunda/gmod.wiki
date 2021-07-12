@@ -21,7 +21,8 @@ You need to have an autorun Lua file. Either place one in `garrysmod/lua/autorun
 -- Autorun file
 AddCSLuaFile()
 
-JMod.LuaConfig = JMod.LuaConfig or {}
+JMod = JMod or {}
+JMod.LuaConfig = JMOD_LUA_CONFIG or {}
 JMod.LuaConfig.BuildFuncs = JMod.LuaConfig.BuildFuncs or {}
 
 JMod.LuaConfig.BuildFuncs["myThing"] = function(playa, position, angles)
@@ -36,16 +37,14 @@ JMod.LuaConfig.BuildFuncs["myThing"] = function(playa, position, angles)
 
 After that, you can use the name of the function as part of the config file, as follows:
 ```json
-"Blueprints": {
-	"My Blueprint": [
-		"FUNC spawnMyThing",
-		{
-			"parts": 500.0,
-			"advparts": 100,
-		},
-		2.0
-	]
-}
+"My Cool Thing": [
+	"FUNC spawnMyThing",
+	{
+                 "parts": 20.0
+	},
+	1.0,
+	"Other"
+]
 ```
 
 ## Armor Offsets

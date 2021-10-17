@@ -3,6 +3,8 @@ Several types of resources exist in JMod, each represented by 1 respective entit
 
 Resources are consumed by entities to function, used to build, craft or upgrade; some also have their own functionality.
 
+INTERNAL NAME REFERENCE FOR SERVER DEVELOPERS TO USE WITH JMOD_CONFIG.TXT: https://github.com/Jackarunda/gmod/blob/master/lua/autorun/jmod_init.lua#L11
+
 # Resource Types
 
 ### Advanced Parts

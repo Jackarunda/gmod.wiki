@@ -43,10 +43,17 @@ After that, you can use the name of the function as part of the config file, as 
                  "parts": 20.0
 	},
 	1.0,
-	"Other"
+	"Other",
+        "This is my thing.\nThere are many like it, but this one is mine."
 ]
 ```
-
+You can also use \n like above to split up long lines to nicely format your descriptions, should they get lengthy.
+Workbench and Build Kit items have their descriptions as above, but radio orders have theirs as below instead.
+```json
+"gas": [
+	"5 cans of fuel used for crafting items and running generators.",
+	["ent_jack_gmod_ezgas",5.0]],
+```
 ## Armor Offsets
 
 JMod's armor may not fit properly on every playermodel. Armor offsets allow you to define custom position, angles and scale for armor on specific playermodels so that they look good.

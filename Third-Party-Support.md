@@ -1,7 +1,7 @@
 ### In your own addon, you can add new armor to the JMod armor table using the following method:
 
 ```
-JMod_AdditionalArmorTable = {
+JMod.AdditionalArmorTable = {
 
 ["my new piece"] = {
         PrintName = "My New Piece",

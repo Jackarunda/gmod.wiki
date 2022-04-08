@@ -1,5 +1,7 @@
 # Server
 
+NOTE: For any hooks that control if something can be crafted or ordered, it is recommended to avoid using too much conditions as they can act strangely such as returning a certain message as a second argument in the center of your screen no matter what item is chosen. If a particular item has a lot of conditions, try packing them into one local variable and then using that variable as a condition.
+
 ## `JMod_CanRadioRequest(ply, transceiver, pkg)`
 ### Description
 

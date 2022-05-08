@@ -1,19 +1,28 @@
 ### In your own addon, you can add new armor to the JMod armor table using the following method:
 
 ```
-JMod.AdditionalArmorTable = {
+JMod_AdditionalArmorTable = JMod_AdditionalArmorTable or {}
 
-["my new piece"] = {
-        PrintName = "My New Piece",
-	mdl="gewhr",
-	def=5,
-	dur=10,
-	ang=Angle(0,0,0),
-	pos=Vector(1,2,3),
-	--etc
-},
---rinse and repeat from this point; separate all tables except for the last one with a comma.
+JMod_AdditionalArmorTable["my new piece"] = {
+	PrintName = "CONE",
+	mdl = "models/props_junk/trafficcone001a.mdl",
+	mat = "models/mat_jack_gmod_trafficcone",
+	clr = { r = 240, g = 120, b = 0 },
+	slots = {
+		head = .7, -- fractional coverage of this slot
+	},
+	def = NonArmorProtectionProfile, -- which (local) damage-type protection profile table
+	bon = "ValveBiped.Bip01_Head1",
+	siz = Vector(.85, .85, .85),
+	pos = Vector(-3.5, 15.5, 0),
+	ang = Angle(-90, 18, 0),
+	wgt = 4,
+	dur = 10,
+	mskmat = "mats_jack_gmod_sprites/one-quarter-from-top-blocked.png", -- optional, if this armor has a HUD overlay
+	ent = "ent_jack_gmod_ezarmor_trafficcone" -- whichever entity you want to be created for this
 }
+
+-- rinse and repeat
 ```
 
 Place this in any SHARED file that runs before InitPostEntity (autorun works well) and its contents will be merged with the default jmod armor table.

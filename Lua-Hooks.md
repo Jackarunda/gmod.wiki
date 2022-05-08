@@ -209,6 +209,7 @@ If `false`, the heal will abort.
 
 If override is a number, the amount of health restored this tick will be set to this value (clamped by the entity's max health).
 
+The functions below are upcoming.
 ## `JMod.AddNewRadioOutpost(teamID)`
 ### Description 
 

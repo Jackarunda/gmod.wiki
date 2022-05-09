@@ -1,9 +1,9 @@
 ### In your own addon, you can add new armor to the JMod armor table using the following method:
 
 ```
-JMod_AdditionalArmorTable = JMod_AdditionalArmorTable or {}
+JMod.AdditionalArmorTable = JMod.AdditionalArmorTable or {}
 
-JMod_AdditionalArmorTable["my new piece"] = {
+JMod.AdditionalArmorTable["my new piece"] = {
 	PrintName = "CONE",
 	mdl = "models/props_junk/trafficcone001a.mdl",
 	mat = "models/mat_jack_gmod_trafficcone",

@@ -50,3 +50,20 @@ Likewise, you can easily deplete the armor's chemical charge (like for gasmasks,
 JMod_DepleteArmorChemicalCharge(ply, amt)
 ```
 Keep in mind that the amt should generally be a very small amount, like `.02`. Most the JMod chemical air filters only have a chem charge on the order of a dozen or so.
+
+### Custom Icon Support
+
+WARNING: This section is for advanced server owners/developers that use Jmod extensively beyond just adding it to their server in order to create a unique experience for their players.
+
+As of June 19th, 2022, it is possible to add custom icons for craftables and packages that display directly to the left of each item's name. 
+
+To do so, you must either create a new content pack addon or use an existing content pack addon for your server, or client if running in SP, with the icons in PNG format with the following path: materials/entities/my_entity_class_name.png OR materials/jmod_selection_menu_icons/Order Name.png. Order Name is cAsE seNsiTivE, while my_entity_class_name is not.
+
+To make a new WS addon, make a folder and name it something you can find easily, such as "My Server's Content Pack". 
+
+After that is done, you want to make a folder called materials, and then follow the path/naming format above for creating icons. The icons can be anything you wish them to be, as long as they are in PNG format.
+
+Crowbar is highly recommended due to its many features and ease of use thanks to its UI, so go ahead and install it on your machine. 
+Once that is done, go to the Publish tab and click "Add Item". Fill out the form below, browse to your addon's location, choose a preview icon for your addon, then click "Publish". After the addon is published, check your Workshop files page on the Steam Workshop to find your addon, and then add it to your server or subscribe to it if running in SP. 
+
+Voila! You now have icons for your craftables and/or packages. To add new ones, simply add new PNGs while following the path/naming format.

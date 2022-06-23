@@ -22,7 +22,7 @@ You need to have an autorun Lua file. Either place one in `garrysmod/lua/autorun
 AddCSLuaFile()
 
 JMod = JMod or {}
-JMod.LuaConfig = JMOD_LUA_CONFIG or {}
+JMod.LuaConfig = JMod.LuaConfig or {}
 JMod.LuaConfig.BuildFuncs = JMod.LuaConfig.BuildFuncs or {}
 
 JMod.LuaConfig.BuildFuncs["spawnMyThing"] = function(playa, position, angles)

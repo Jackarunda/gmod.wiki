@@ -9,9 +9,9 @@ Some devices, like the Sentry and Medbay, are upgradable. Use a Build Kit's prim
 # Aid Radio
 The Aid Radio connects the user with an off-map outpost that can deliver supplies by airdrop. Upon request and after approximately 60 seconds, the outpost will deliver a strongbox on parachute to the radio's nearby location. The strongbox can then be Used (E) to reveal its contents.
 
-To use the Aid Radio, turn it on with the Use (E) key, then type in chat `supply radio: [item name]` (without brackets). Say `supply radio: help` to see a list of items that can be requested, and `supply radio: status` to receive an update on the station's current status.
+To use the Aid Radio, turn it on with the Use (E) key, then type in chat `supply radio: [item name]` (without brackets). Say `supply radio: help` to see a list of items that can be requested, and `supply radio: status` to receive an update on the station's current status. ALT+E also opens menus on radios that are ready for deliveries.
 
-Antimatter and Fissure Material are restricted items. This means when you first order it, you have to wait 10 minutes for the station to restock (after which you can order it once). 
+Antimatter and Fissure Material are restricted items. This means when you first order it, you have to wait 10 minutes for the station to restock (after which you can order it once). Some servers may have different package restrictions.
 
 # Automated Field Hospital
 Also known as the Medbay, this device is a healing station that will rapidly bring its occupant to full health by using Medical Supplies. 

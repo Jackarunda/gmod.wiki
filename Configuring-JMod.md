@@ -37,22 +37,30 @@ JMod.LuaConfig.BuildFuncs["spawnMyThing"] = function(playa, position, angles)
 
 After that, you can use the name of the function as part of the config file, as follows:
 ```json
-"My Cool Thing": [
-	"FUNC spawnMyThing",
-	{
-                 "parts": 20.0
-	},
-	1.0,
-	"Other",
-        "This is my thing.\nThere are many like it, but this one is mine."
-]
+"My Cool Thing": {
+			"craftingReqs": {
+				"basic parts": 999999.0
+			},
+			"results": "FUNC MyCoolThing",
+			"sizeScale": 1.5,
+			"category": "TRLRS",
+			"craftingType": "toolbox",
+			"description": "MyCoolThing"
+		}
 ```
 You can also use \n like above to split up long lines to nicely format your descriptions, should they get lengthy.
 Workbench and Build Kit items have their descriptions as above, but radio orders have theirs as below instead.
 ```json
-"gas": [
-	"5 cans of fuel used for crafting items and running generators.",
-	["ent_jack_gmod_ezgas",5.0]],
+"gas": {
+				"category": "Resources",
+				"results": [
+					[
+						"ent_jack_gmod_ezgas",
+						3.0
+					]
+				],
+				"description": "3 canisters of gas used for crafting items and powering the EZ Workbench"
+			},
 ```
 ## Armor Offsets
 

@@ -58,6 +58,25 @@ Propellant is a crafting resource primarily used for making Ammo and Munitions.
 ### Rations
 Rations are a form of edible resource, represented by Nutrient Boxes. Eating rations grants you very slow health regen, but eating regularly also increases your maximum health.
 
+### Ores
+Ores are unrefined resources that can be dug up from the ground, and can be turned into ingots via a refiner (coming in Economy Pt. 2).
+Resources such as iron, aluminum, uranium, and copper can be found as ore.
+
+### Ingots
+Ingots are refined ready-to-use resources, things like steel, aluminum, copper, and gold can be found as ingots, or refined into from their respective ores.
+
+### Wood
+This little box made of wood, containing wood, can help you build the tree fort you've always wanted.
+
+### Glass
+Glass can either be used for the beautiful stained glass of your cathedral, or cemented into the top of your concrete wall to stop intruders.
+
+### Ceramic
+Ceramics are very useful for creating planting pot helmets, or for creating a statue of yourself
+
+### Plastic
+Ever wanted to fill an ocean and kill all aquatic wildlife with pure industrial greed? Now you can, with this block of BPA-Free plastic.
+
 # Using Resources
 ![](https://imgur.com/gbXutKf.jpg)
 Resource boxes can be picked up with the Use key (E). For consuming the resource (Rations and Ammo), hold the Walk key while pressing Use (ALT+E).

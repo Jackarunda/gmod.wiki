@@ -52,15 +52,15 @@ You can also use \n like above to split up long lines to nicely format your desc
 Workbench and Build Kit items have their descriptions as above, but radio orders have theirs as below instead.
 ```json
 "gas": {
-				"category": "Resources",
-				"results": [
-					[
-						"ent_jack_gmod_ezgas",
-						3.0
-					]
-				],
-				"description": "3 canisters of gas used for crafting items and powering the EZ Workbench"
-			},
+		"category": "Resources",
+		"results": [
+			        [
+		                        "ent_jack_gmod_ezgas",
+				         3.0
+			        ]
+		],
+		"description": "3 canisters of gas used for crafting items and powering the EZ Workbench"
+	},
 ```
 ## Armor Offsets
 

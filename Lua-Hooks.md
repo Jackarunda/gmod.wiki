@@ -85,6 +85,31 @@ end)
 ```
 This code snippet makes deliveries twice as fast for admins.
 
+
+***
+## `JMod_OnRadioDeliver(stationID, dropPos)`
+### Description
+
+This hook is called when a package is about to be delivered, you can override the method of delivery here
+
+### Arguments:
+1. **Number** `stationID`
+
+All info about the station, the last caller and it's package can be obtained with `JMod.EZ_RADIO_STATIONS[stationID]`
+
+2. **Vector** `dropPos`
+
+The vector to drop the package
+
+### Returns:
+1. **Bool** `alternateDelivery` 
+
+Set this to true to cancel the default delivery method, this is important if you don't want two packages showing up at once
+
+Note: This is a rather advanced hook and should only be used if you know what you are doing.
+Ask for help in the discord if you need advice
+
+
 ***
 ## `JMod_CanWorkbenchBuild(ply, workbench, itemName)`
 ### Description
@@ -179,7 +204,6 @@ The player about to be healed.
 1. **Boolean** / **Number** `override`
 
 If `false`, the heal will abort. This won't kick the player out - the field hospital will still continue trying to heal the player, running this hook every time.
-
 If override is a number, the amount of health restored this tick will be set to this value (clamped by the player's max health).
 
 ***
@@ -206,5 +230,77 @@ The medkit used by the player.
 1. **Boolean** / **Number** `override`
 
 If `false`, the heal will abort.
-
 If override is a number, the amount of health restored this tick will be set to this value (clamped by the entity's max health).
+
+***
+## `JMod_PostLuaConfigLoad(config)`
+### Description
+
+This hook is run as soon as the lua config is validated and loaded, you can insert or modify things to the JMod tables safely here
+
+### Arguments:
+1. **Table** `config`
+
+
+***
+## `JMod_SalvageResults(ent, results, mat, mdl, specialized)`
+### Description
+
+This is run when something checks the salvage yield of an entity
+
+### Arguments:
+1. **Entity** `ent`
+
+The entity to check
+
+2. **Table** `results`
+
+The current results that will be returned
+
+2. **String** `mat`
+
+The physics material of the entity
+
+3. **String** `mdl`
+
+The model name of the entity
+
+4. **Bool** `specialized`
+
+Whether or not this has specialized results depending on different factors
+
+### Returns:
+1. **Boolean** / **Table** `FinalResults`
+
+If false gives no results, or replace the results with your own
+
+2. **String** `Message`
+
+A message to append to the normal debug command
+
+
+***
+## `JModHookEZArmorSync(ply)`
+### Description
+
+This hook is run whenever JMod syncs armor data between players.
+
+### Arguments:
+1. **Entity** `ply`
+
+Player who is the subject of the sync
+
+
+***
+## `JMod_HookName(args)`
+### Description
+
+Dito.
+
+### Arguments:
+1. **Entity** `ply`
+
+### Returns:
+1. **Boolean** / **Number** `override`
+
+Override Info

@@ -59,7 +59,7 @@ If `true`, the radio request is accepted.
 2. **String** `msg` 
 Response to the player's request
 
-###Note:
+### Note:
 This is an advanced hook to use
 
 ***

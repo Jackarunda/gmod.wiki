@@ -37,6 +37,30 @@ This code snippet restricts antimatter to admins only.
 
 # Server
 
+***
+## `JMod_CustomRadioRequest(ply, transceiver, pkg)`
+### Description
+This hook is called when the radio doesn't have any other response to the request, you can use this hook for things like custom airstrikes.
+
+### Arguments:
+1. **Entity** `ply`
+The player who requested aid.
+
+2. **Entity** `transceiver`
+The radio that was used.
+
+3. **String** `message`
+The player's message.
+
+### Returns:
+1. **Boolean** `override` 
+If `true`, the radio request is accepted.
+
+2. **String** `msg` 
+Response to the player's request
+
+###Note:
+This is an advanced hook to use
 
 ***
 ## `JMod_RadioDelivery(ply, transceiver, pkg, time, pos)`

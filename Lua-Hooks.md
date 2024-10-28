@@ -264,7 +264,7 @@ A message to append to the normal debug command
 
 
 ***
-## `JModHookEZArmorSync(ply)`
+## `JMod_EZarmorSync(ply)`
 ### Description
 This hook is run whenever JMod syncs armor data between players.
 

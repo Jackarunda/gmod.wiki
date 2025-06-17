@@ -346,3 +346,33 @@ Whether this attacker is going to default to attack
 ### Returns:
 1. **Boolean** `override`
 Return `true` or `false` here to dictate whether or not to attack
+
+***
+## `JMod_OnRecipeCrafted(ply, craftEnt, ent, itemName)`
+### Description
+This hook is ran when a recipe is successfully crafted; useful for manipulating the spawned entity directly, or adding it to its count.
+
+### Arguments:
+1. **Entity** `ply`
+The player that crafted the recipe.
+
+2. **Entity** `craftEnt`
+The entity that was used to craft the recipe.
+
+3. **Entity** `ent`
+The entity that was crafted.
+
+4. **String** `itemName`
+The name of the craftable used by the player. Table can be retrieved via `JMod.Config.Craftables[itemName]`.
+
+***
+## `JMod_OnPackageObjectSpawned(ply, ent`
+### Description
+This hook is ran when an item is spawned via an opened Aid Package.
+
+### Arguments:
+1. **Entity** `ply`
+The player that crafted the recipe.
+
+2. **Entity** `craftEnt`
+The entity that was used to craft the recipe.

@@ -115,7 +115,7 @@ The vector to drop the package
 
 ### Returns:
 1. **Bool** `alternateDelivery` 
-Set this to true to cancel the default delivery method, this is important if you don't want two packages showing up at once
+Return `true` to cancel the default delivery method, this is important if you don't want two packages showing up at once
 
 2. **Number** `returnToBaseModifier`
 If this number is less than the normal return to base time, it will be used instead.

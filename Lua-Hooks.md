@@ -118,7 +118,7 @@ The vector to drop the package
 Return `true` to cancel the default delivery method, this is important if you don't want two packages showing up at once
 
 2. **Number** `returnToBaseModifier`
-If this number is less than the normal return to base time, it will be used instead.
+This number will override the normal time it takes for the outpost to be ready again.
 
 Note: This is a rather advanced hook and should only be used if you know what you are doing.
 Ask for help in the discord if you need advice
